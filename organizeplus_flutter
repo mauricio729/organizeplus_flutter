@@ -1,0 +1,33 @@
+name: organize_plus
+description: A colorful minimalistic tasks app for coursework demo.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.0.5
+  table_calendar: ^3.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+git init
+
+git add lib/*.dart
+
+git commit -m "Projeto OrganizePlus - Flutter"
+
+
+git branch -M main
+git remote add origin https://github.com/mauricio729/organizeplus_flutter
+
+git push -u origin main
